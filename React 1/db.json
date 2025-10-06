@@ -1,0 +1,25 @@
+{
+  "alunos": [
+    {
+      "id": "1",
+      "nome": "João Silva",
+      "idade": 20,
+      "email": "joao.silva@gmail.com",
+      "curso": "Engenharia"
+    },
+    {
+      "id": "2",
+      "nome": "Maria Oliveira",
+      "email": "maria.oliveira@gmail.com",
+      "idade": 22,
+      "curso": "Medicina"
+    },
+    {
+      "id": "3",
+      "nome": "Pedro Santos",
+      "email": "pedro.santos@gmail.com",
+      "idade": 21,
+      "curso": "Direito"
+    }
+  ]
+}
